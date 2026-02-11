@@ -1,0 +1,16 @@
+
+body {
+position: relative;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 50px;
+    background-image: url('רקע.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+}
+#wordDisplay span {
+    font-size: 50px;
+    margin: 0 2px;
+}

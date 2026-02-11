@@ -1,0 +1,66 @@
+
+body {
+    display: flex;
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8; /* צבע רקע כללי */
+    justify-content: center;
+    align-items: center;
+    background-image: url('תמונת\ רקע\ לכניסה.png');
+    position: relative;
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+    height: 100vh; /* גובה מלא של המסך */
+    margin: 0;
+    z-index: -1; 
+}
+.container {
+    background-color: #fff; /* צבע הרקע של המסגרת */
+    border-radius: 8px; /* פינות מעוגלות */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* הצללה */
+    padding: 40px; /* ריפוד פנימי */
+    width: 300px; /* רוחב קבוע */
+}
+h2{
+    font-size: 3rem;
+    color: #007BFF;
+    direction:rtl;
+    text-align: center;
+    font-family: 'Roboto';
+}
+.input-field {
+    display: block;
+    margin-bottom: 15px;
+    padding: 10px;
+    width: 100%;
+    border: 1px solid #2534bc;
+    border-radius: 4px; /* פינות מעוגלות */
+    transition: border-color 0.3s; /* אנימציה לחלק מהשינוי */
+}
+.input-field:focus {
+    border-color: #1473bb; /* צבע של קו מתמקד */
+    outline: none; /* הסרת קו מתמקד */
+}
+.button {
+    background-color: #1e43b1; /* צבע כפתור */
+    color: white; /* צבע טקסט */
+    padding: 10px;
+    border: none;
+    border-radius: #2534bc 4px; /* פינות מעוגלות */
+    cursor: pointer; /* מצביע על כפתור */
+    width: 100%; /* רוחב מלא */
+    transition: background-color 0.3s; /* שינוי צבע */
+}
+.button:hover {
+    background-color: #1633d8; /* צבע כפתור בהעברה */
+}
+.toggle {
+    cursor: pointer;
+    color: #007BFF; /* צבע קישור */
+    text-decoration: underline; /* תחתית קו */
+    text-align: center; /* מרכז את הטקסט */
+    margin-top: 15px; /* רווח מעל */
+}
+.hidden {
+    display: none;
+}

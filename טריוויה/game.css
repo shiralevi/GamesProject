@@ -1,0 +1,66 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9ecef;
+    text-align: center;
+    color: #333;
+    background-image: url('תמונה\ 1.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  height: 100vh; 
+}
+.question-card {
+    background-color: #fff;
+    border: 2px solid #007bff;
+    border-radius: 12px;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 500px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+.answer-card {
+    background-color: #fff;
+    border: 2px solid #6c757d;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 10px auto;
+    max-width: 400px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+.answer-card:hover {
+    transform: scale(1.05);
+    background-color: #f8f9fa;
+}
+.correct {
+    border-color: green;
+    background-color: #d4edda;
+    animation: shake 0.5s;
+}
+.incorrect {
+    border-color: red;
+    background-color: #f8d7da;
+    animation: shake 0.5s;
+}
+@keyframes shake {
+    0% { transform: translate(0); }
+    25% { transform: translate(-5px); }
+    50% { transform: translate(5px); }
+    75% { transform: translate(-5px); }
+    100% { transform: translate(0); }
+}
+h1 {
+    margin-top: 20px;
+    
+    color: rgb(12, 66, 154);
+    font-size: 90px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h2 {
+    margin: 20px;
+    
+    color: rgb(12, 81, 154);
+    font-size: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}

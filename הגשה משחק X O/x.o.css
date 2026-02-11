@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 120vh;
+    background-color: #f4f4f4;
+    background-image: url('רקע.png');
+    
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+    margin: 0 auto;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    background-color: #deace2;
+    color: rgb(227, 12, 166);
+    font-size: 100px;
+}
+ /* body{ 
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+.X_O{
+   display: grid;
+   grid-template-columns: 30% 30% 30% ;
+}*/
+button{
+    height: 120px;
+    width: 200px;
+    font-size: 60px;
+    margin: 10px;
+    margin-left: -70px;
+    justify-content: center;
+    align-items: center;
+    background-color: #d1ced1;
+    background-color:    #dbc5c9;
+
+}
+#delete{
+    font-size: 12px;
+    width: 100px;
+    height: 20px;
+}
+h1{
+    color: rgb(154, 12, 12);
+    font-size: 90px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}  
+.play{
+    margin-left: -75vw;
+}
+#p2{
+    font-size: 40px;
+    color:rgb(212 141 214);
+}
+#p1{
+    font-size: 40px;
+    color:rgb(212 141 214);
+}

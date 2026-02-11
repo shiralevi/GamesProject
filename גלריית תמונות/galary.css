@@ -1,0 +1,26 @@
+#img{
+    display: flex;
+    height: 600px;
+    width: 650px;
+    background-color: black;
+}
+#left{ 
+    margin-bottom: 20px;
+    margin-left: 150vh;
+   
+}
+#right{
+    margin-bottom: 100px;
+    margin-left:10vh;
+   
+}
+#img{
+    margin-top: 0vh;
+    margin-left: 50vh;
+}
+#h1{
+    margin-left: 150vh;
+    color: rgb(240, 15, 15);
+    font-size:xxx-large ;
+
+}
